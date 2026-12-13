@@ -13,15 +13,15 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: ðŸ“¥ Checkout Codebase
+      - name: 📥 Checkout Codebase
         uses: actions/checkout@v4
 
-      - name: âš™ï¸ Setup Node.js 20
+      - name: ⚙️ Setup Node.js 20
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      - name: ðŸ“Š Run Sales Audit & Dual Mobile Dispatch
+      - name: 📊 Run Sales Audit & Dual Mobile Dispatch
         env:
           REPORT_EMAIL: ${{ secrets.REPORT_EMAIL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -32,7 +32,7 @@ jobs:
         run: |
           node scripts/weekly-review.js
 
-      - name: ðŸš€ Auto-Deploy Updated Site to Netlify
+      - name: 🚀 Auto-Deploy Updated Site to Netlify
         env:
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
