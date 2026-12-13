@@ -2,14 +2,154 @@
   "maxBudgetSgd": 5,
   "haltThresholdPercent": 85,
   "hardHaltLimitSgd": 4.25,
-  "totalCostSgd": 0.03675,
-  "totalCostUsd": 0.02744,
-  "totalCalls": 98,
-  "totalPromptTokens": 60760,
-  "totalCompletionTokens": 76440,
+  "totalCostSgd": 0.042,
+  "totalCostUsd": 0.03136,
+  "totalCalls": 112,
+  "totalPromptTokens": 69440,
+  "totalCompletionTokens": 87360,
   "status": "HEALTHY",
-  "lastUpdated": "2026-11-03T23:48:56.935Z",
+  "lastUpdated": "2026-11-28T02:20:44.727Z",
   "history": [
+    {
+      "timestamp": "2026-11-28T02:20:44.727Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B08DNJ8L55",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.042
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.727Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0H794KJX7",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.041625
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.726Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B076FG8YQJ",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.04125
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.726Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0BS1QGN4Y",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.040875
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.725Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0FVFCB9F6",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.0405
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.725Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0FSJFFW67",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.040125
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.724Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B09W9TPJGZ",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.03975
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.724Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0HCTFM5TG",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.039375
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.723Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0GSX4BP21",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.039
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.723Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0GJ75792F",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.038625
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.722Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0DYDZRD1F",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.03825
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.721Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B001GKLYDK",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.037875
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.721Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0GL7NYHP3",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.0375
+    },
+    {
+      "timestamp": "2026-11-28T02:20:44.720Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B08L73QL1V",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.037125
+    },
     {
       "timestamp": "2026-11-03T23:48:56.935Z",
       "provider": "gemini-1.5-flash",
@@ -869,126 +1009,6 @@
       "costUsd": 0.00028,
       "costSgd": 0.000375,
       "accumulatedSgd": 0.004875
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.964Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0CNZFNH2G",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.0045
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.954Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B07FSBH6XY",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.004125
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.946Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0GG8QWYLT",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.00375
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.934Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0C34WWGXP",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.003375
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.919Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0C8KHTD16",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.003
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.909Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0GXYZGQ93",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.002625
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.897Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0CSSRJCCZ",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.00225
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.890Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0GYR746MG",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.001875
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.884Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0DQSK8Y52",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.0015
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.874Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0BQ5W17CC",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.001125
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.865Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0BBB76WYQ",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.00075
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.859Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0GVSBV7V9",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.000375
     }
   ]
 }

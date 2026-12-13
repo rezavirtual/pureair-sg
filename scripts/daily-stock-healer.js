@@ -30,24 +30,43 @@ async function checkStock(asin) {
         'Accept-Language': 'en-SG,en;q=0.9'
       }
     });
-    if (!res.ok) return { inStock: false, status: res.status };
+    if (!res.ok) return { indeterminate: true, inStock: null, status: res.status };
     const html = await res.text();
-    const isOOS = html.includes('Currently unavailable');
-    return { inStock: !isOOS, status: 200 };
+    if (/validateCaptcha|Enter the characters you see below/i.test(html)) {
+      return { indeterminate: true, inStock: null, status: 429, captcha: true };
+    }
+    if (!/id="dp"|id="productTitle"|id="availability"/i.test(html)) {
+      return { indeterminate: true, inStock: null, status: 200, unexpectedHtml: true };
+    }
+    const availBlock = html.match(/id="availability"[\s\S]{0,600}/i)?.[0] || '';
+    const isOOS = /Currently unavailable|We don't know when or if this item will be back in stock/i.test(availBlock);
+    const hasBuyBox = /id="add-to-cart-button"/i.test(html) || /In Stock/i.test(availBlock);
+    return { indeterminate: false, inStock: !isOOS && hasBuyBox, status: 200 };
   } catch (err) {
-    return { inStock: false, error: err.message };
+    return { indeterminate: true, inStock: null, error: err.message };
   }
 }
 
 let healedCount = 0;
 let inStockCount = 0;
 let outOfStockCount = 0;
+let skippedCount = 0;
 
 for (let i = 0; i < products.length; i++) {
   const p = products[i];
-  const { inStock } = await checkStock(p.asin);
+  const check = await checkStock(p.asin);
 
-  if (inStock) {
+  if (check.indeterminate) {
+    skippedCount++;
+    if (p.inStock === false) {
+      outOfStockCount++;
+      if (p.affiliateUrl?.includes('/s?k=')) healedCount++;
+    } else {
+      inStockCount++;
+    }
+    const reason = check.captcha ? 'CAPTCHA' : (check.error || `HTTP ${check.status}`);
+    console.log(`⚠ [SKIPPED - ${reason}] ${p.asin} - preserved existing state`);
+  } else if (check.inStock) {
     inStockCount++;
     p.inStock = true;
     p.affiliateUrl = `https://www.amazon.sg/dp/${p.asin}/?tag=${TAG}&linkCode=ogi&th=1&psc=1`;
@@ -55,13 +74,20 @@ for (let i = 0; i < products.length; i++) {
   } else {
     outOfStockCount++;
     p.inStock = false;
-    const searchKeywords = encodeURIComponent(`${p.brand || ''} ${p.category || 'pet tech'}`.trim());
+    const searchKeywords = encodeURIComponent(`${p.brand || ''} ${p.category || 'air purifier'}`.trim());
     p.affiliateUrl = `https://www.amazon.sg/s?k=${searchKeywords}&tag=${TAG}&linkCode=ogi`;
     healedCount++;
     console.log(`⚡ [HEALED -> FALLBACK] ${p.asin} is out of stock. Routed to live Amazon.sg category search.`);
   }
 
   await new Promise(r => setTimeout(r, 150));
+}
+
+if (skippedCount === products.length) {
+  console.log(`================================================================`);
+  console.log(`[ABORTED SAVE] All ${products.length} checks were blocked/indeterminate; existing seed & health report preserved.`);
+  console.log(`================================================================`);
+  process.exit(0);
 }
 
 fs.writeFileSync(seedPath, JSON.stringify(products, null, 2), 'utf8');
@@ -74,9 +100,10 @@ fs.writeFileSync(reportPath, JSON.stringify({
   total: products.length,
   inStock: inStockCount,
   outOfStock: outOfStockCount,
-  healedWithSmartFallback: healedCount
+  healedWithSmartFallback: healedCount,
+  ...(skippedCount > 0 ? { skippedBlocked: skippedCount } : {})
 }, null, 2), 'utf8');
 
 console.log(`================================================================`);
-console.log(`[HEAL COMPLETE] In-Stock: ${inStockCount} | Healed with Fallbacks: ${healedCount} / ${products.length}`);
+console.log(`[HEAL COMPLETE] In-Stock: ${inStockCount} | Healed with Fallbacks: ${healedCount} / ${products.length}${skippedCount ? ` (Skipped: ${skippedCount})` : ''}`);
 console.log(`================================================================`);

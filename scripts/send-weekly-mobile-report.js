@@ -78,7 +78,7 @@ export class WeeklyMobileReporter {
     };
 
     const mobileText = 
-`⚡ *GlowDevice SG — Weekly Executive Sales Digest*
+`⚡ *PureAir SG — Weekly Executive Sales Digest*
 📅 *Period:* 7-Day Performance (${today})
 🇸🇬 *Store:* Amazon.sg (\`pettechsg-22\`)
 🎯 *Target:* S$135.00 SGD/mo ($100/mo) | Next: S$135.00/wk
@@ -100,7 +100,7 @@ export class WeeklyMobileReporter {
 
 🎯 *EXECUTIVE ACTIONS ACTIVE*
 • 3 Singapore HDB buyer guides indexed on Netlify CDN.
-• Mobile Dashboard: https://glowdevice-sg.netlify.app/dashboard/ (PIN: 8795)`;
+• Mobile Dashboard: https://air.auraequip.com/dashboard/ (PIN: 8795)`;
 
     digest.mobileFormattedText = mobileText;
     fs.writeFileSync(this.digestPath, JSON.stringify(digest, null, 2), 'utf-8');
@@ -121,7 +121,7 @@ export class WeeklyMobileReporter {
 
     return new Promise((resolve) => {
       const req = https.request({
-        hostname: 'glowdevice-sg.netlify.app',
+        hostname: 'air.auraequip.com',
         path: '/',
         method: 'POST',
         headers: {
@@ -197,7 +197,7 @@ export class WeeklyMobileReporter {
 
   async executeWeeklyReport() {
     console.log(`\n================================================================`);
-    console.log(`📲 GENERATING GLOWDEVICE SG WEEKLY SALES DIGEST FOR MOBILE & EMAIL`);
+    console.log(`📲 GENERATING PUREAIR SG WEEKLY SALES DIGEST FOR MOBILE & EMAIL`);
     console.log(`================================================================\n`);
 
     const digest = this.compileWeeklyDigest();

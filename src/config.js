@@ -70,7 +70,7 @@ export const CONFIG = {
   categories: [
     { slug: 'compressor-dehumidifiers', name: 'Compressor Dehumidifiers', icon: '💧', desc: 'Heavy-duty 12L-16L moisture extraction for HDB master bedrooms and living rooms.' },
     { slug: 'hepa-air-purifiers', name: 'HEPA Air Purifiers', icon: '🍃', desc: 'Medical-grade H13 filtration capturing regional haze, PM2.5, and dust mites.' },
-    { slug: 'wardrobe-mold-defense', name: 'Wardrobe Mold Defense', icon: '👔', desc: 'Compact permanent peltier units safeguarding luxury bags, shoes, and clothes.' },
+    { slug: 'compact-wardrobe-dehumidifiers', name: 'Wardrobe Mold Defense', icon: '👔', desc: 'Compact permanent peltier units safeguarding luxury bags, shoes, and clothes.' },
     { slug: 'air-monitors', name: 'Air Monitors & Sensors', icon: '📊', desc: 'High-precision digital hygrometers and smart WiFi mold alert sensors.' }
   ]
 };

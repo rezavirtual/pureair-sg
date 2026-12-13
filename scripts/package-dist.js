@@ -8,9 +8,9 @@ const ROOT = path.join(__dirname, '..');
 
 export function packageDistZip() {
   const scriptPath = path.join(ROOT, 'scripts', 'package-zip.ps1');
-  console.log(`📦 Packaging dist/ into glowdevice-dist.zip with POSIX forward slashes...`);
+  console.log(`📦 Packaging dist/ into pureair-dist.zip with POSIX forward slashes...`);
   execSync(`powershell -ExecutionPolicy Bypass -File "${scriptPath}"`, { stdio: 'inherit' });
-  console.log(`✔ glowdevice-dist.zip is ready for Netlify Drop.`);
+  console.log(`✔ pureair-dist.zip is ready for Netlify Drop.`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

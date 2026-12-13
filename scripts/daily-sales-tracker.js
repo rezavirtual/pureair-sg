@@ -28,7 +28,7 @@ export class DailySalesTracker {
     this.ensureDirectories();
     const today = new Date().toISOString().split('T')[0];
     console.log(`\n================================================================`);
-    console.log(`📊 GLOWDEVICE SG: AUTONOMOUS DAILY SALES & PERFORMANCE AUDIT`);
+    console.log(`📊 PUREAIR SG: AUTONOMOUS DAILY SALES & PERFORMANCE AUDIT`);
     console.log(`📅 Date: ${today} (Singapore Time)`);
     console.log(`================================================================\n`);
 

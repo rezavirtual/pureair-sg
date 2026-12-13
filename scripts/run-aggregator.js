@@ -6,8 +6,8 @@ import { CONFIG } from '../src/config.js';
 
 async function main() {
   console.log('\n================================================================================');
-  console.log('⚡ GLOWDEVICE SG: AUTONOMOUS AMAZON.SG AFFILIATE AGGREGATOR PIPELINE');
-  console.log('Target Market: Singapore (Amazon.sg) | Currency: SGD (S$) | Niche: Beauty & Personal Care Tech');
+  console.log('⚡ PUREAIR SG: AUTONOMOUS AMAZON.SG AFFILIATE AGGREGATOR PIPELINE');
+  console.log('Target Market: Singapore (Amazon.sg) | Currency: SGD (S$) | Niche: Smart Dehumidifiers & HEPA Air Purifiers');
   console.log('================================================================================\n');
 
   const budgetGuard = new BudgetGuard();
@@ -22,7 +22,7 @@ async function main() {
   // 1. Fetch High-Yield Ergonomic Hardware
   const paapiClient = new AmazonPAAPIClient();
   const products = await paapiClient.fetchProducts();
-  console.log(`\n\x1b[32m✔ Loaded ${products.length} verified ergonomic hardware items from Amazon.sg feed.\x1b[0m\n`);
+  console.log(`\n\x1b[32m✔ Loaded ${products.length} verified clean air & dehumidifier items from Amazon.sg feed.\x1b[0m\n`);
 
   // 2. Synthesize SEO Reviews via Content Generator
   const contentGen = new ContentGenerator(budgetGuard);
@@ -46,7 +46,7 @@ async function main() {
   // 4. Final Ledger & Telemetry Summary
   const finalLedger = budgetGuard.getLedger();
   console.log('\n================================================================================');
-  console.log('✨ GLOWDEVICE SG BUILD COMPLETED SUCCESSFULLY');
+  console.log('✨ PUREAIR SG BUILD COMPLETED SUCCESSFULLY');
   console.log('================================================================================');
   console.log(`Static Files Output:   ${buildResult.distPath}`);
   console.log(`Netlify Config:        dist/netlify.toml & dist/_redirects created`);

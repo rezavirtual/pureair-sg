@@ -24,7 +24,7 @@ export class AmazonPAAPIClient {
   }
 
   async fetchProducts(category = null) {
-    console.log(`\x1b[36m[Amazon.sg Feed]\x1b[0m Reading verified ErgoDesk SG catalog from: ${this.seedPath}...`);
+    console.log(`\x1b[36m[Amazon.sg Feed]\x1b[0m Reading verified PureAir SG catalog from: ${this.seedPath}...`);
     if (!fs.existsSync(this.seedPath)) {
       throw new Error(`Product feed seed file not found at ${this.seedPath}`);
     }

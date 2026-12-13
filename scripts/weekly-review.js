@@ -4,7 +4,7 @@ import { WeeklyMobileReporter } from './send-weekly-mobile-report.js';
 
 async function runWeeklyReview() {
   console.log('================================================================================');
-  console.log('📅 GLOWDEVICE SG: WEEKLY SALES & MARKETING PERFORMANCE REVIEW');
+  console.log('📅 PUREAIR SG: WEEKLY SALES & MARKETING PERFORMANCE REVIEW');
   console.log('================================================================================\n');
 
   // 1. Audit daily sales snapshot

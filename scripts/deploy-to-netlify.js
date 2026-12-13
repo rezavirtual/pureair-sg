@@ -32,6 +32,9 @@ loadEnv();
 
 let rawSiteId = (process.env.NETLIFY_SITE_ID || '').trim().replace(/['"]/g, '');
 const CANONICAL_SITES = {
+  'pureair-sg': '5024bc30-5ccf-4f85-ac0a-53d28e289bdf',
+  'pureair-sg.netlify.app': '5024bc30-5ccf-4f85-ac0a-53d28e289bdf',
+  'https://air.auraequip.com': '5024bc30-5ccf-4f85-ac0a-53d28e289bdf',
   'glowdevice-sg': 'd470c7b1-d8e6-4f29-b939-38facd517897',
   'glowdevice-sg.netlify.app': 'd470c7b1-d8e6-4f29-b939-38facd517897',
   'https://glowdevice-sg.netlify.app': 'd470c7b1-d8e6-4f29-b939-38facd517897',
@@ -46,12 +49,12 @@ if (CANONICAL_SITES[rawSiteId]) {
 }
 
 if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(rawSiteId)) {
-  rawSiteId = 'd470c7b1-d8e6-4f29-b939-38facd517897';
+  rawSiteId = '5024bc30-5ccf-4f85-ac0a-53d28e289bdf';
 }
 
 const SITE_ID = rawSiteId;
 
-export async function deployToNetlify(zipFilePath = path.join(ROOT, 'glowdevice-dist.zip')) {
+export async function deployToNetlify(zipFilePath = path.join(ROOT, 'pureair-dist.zip')) {
   const token = process.env.NETLIFY_AUTH_TOKEN;
 
   if (!token) {
@@ -79,7 +82,7 @@ export async function deployToNetlify(zipFilePath = path.join(ROOT, 'glowdevice-
     }
   }
 
-  console.log(`🚀 Deploying ${path.basename(zipFilePath)} directly to GlowDevice SG Netlify production (${SITE_ID})...`);
+  console.log(`🚀 Deploying ${path.basename(zipFilePath)} directly to PureAir SG Netlify production (${SITE_ID})...`);
   const fileBuffer = fs.readFileSync(zipFilePath);
 
   return new Promise((resolve) => {
@@ -101,7 +104,7 @@ export async function deployToNetlify(zipFilePath = path.join(ROOT, 'glowdevice-
             const data = JSON.parse(responseBody);
             console.log(`✔ Atomic Deploy Successful!`);
             console.log(`  • Deploy ID:   ${data.id}`);
-            console.log(`  • Live URL:    https://glowdevice-sg.netlify.app/`);
+            console.log(`  • Live URL:    https://air.auraequip.com/`);
             console.log(`  • State:       ${data.state}`);
             resolve(data);
           } catch (e) {

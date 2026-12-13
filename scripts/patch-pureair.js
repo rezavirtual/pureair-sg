@@ -13,7 +13,7 @@ content = content.replace(
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "PureAir SG",
-    "url": "https://pureair-sg.netlify.app",
+    "url": "https://air.auraequip.com",
     "description": "Singapore's Premier Clean Air & Tropical Moisture Defense Authority"`
 );
 
@@ -67,7 +67,7 @@ const newGuides = `  getSeoGuidesData(products) {
         summary: 'Why disposable silica gel packs and Thirsty Hippo tubs fail in Singapore humidity within 3 weeks. Comparing renewable mini dehumidifiers, dry-box hygrometers, and airtight sealing for luxury leather care.',
         heroProduct: products.find(p => p.asin === 'B0FVFCB9F6') || products[2],
         content: \`
-          <p>Every homeowner in Singapore has experienced the heartbreak of opening a built-in wardrobe to discover white powdery mildew fuzz coating leather Chanel, Herm�s, or Louis Vuitton bags and designer dress shoes.</p>
+          <p>Every homeowner in Singapore has experienced the heartbreak of opening a built-in wardrobe to discover white powdery mildew fuzz coating leather Chanel, Hermï¿½s, or Louis Vuitton bags and designer dress shoes.</p>
           <p>Disposable calcium chloride moisture absorbers quickly fill with caustic alkaline water, posing leakage risks that permanently stain exotic leathers. Compact rechargeable Peltier and renewable silica cartridges offer a non-toxic, spill-proof alternative that keeps wardrobe microclimates dry for years.</p>
           <h3>Best Practices for Tropical Luxury Wardrobe Defense</h3>
           <ul>

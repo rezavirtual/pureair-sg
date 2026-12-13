@@ -38,7 +38,7 @@ function updateDashboard(filePath) {
   // 1. Replace Header Title
   html = html.replace(
     /<h1>ErgoDesk Singapore - Sales & Marketing Profit Dashboard/g,
-    '<h1>GlowDevice SG — Beauty Tech & Personal Care Profit Dashboard'
+    '<h1>PureAir SG — Beauty Tech & Personal Care Profit Dashboard'
   );
 
   // 2. Replace Strategy Formula & Audience
@@ -72,4 +72,4 @@ function updateDashboard(filePath) {
 
 updateDashboard(dashPath);
 updateDashboard(distDashPath);
-console.log('✨ GlowDevice SG dashboard is now 100% beauty tech verified!');
+console.log('✨ PureAir SG dashboard is now 100% beauty tech verified!');

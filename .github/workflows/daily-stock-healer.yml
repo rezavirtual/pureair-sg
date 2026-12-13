@@ -2,8 +2,8 @@ name: Autonomous Daily Stock Healer & Link Optimization
 
 on:
   schedule:
-    # Runs automatically every day at 00:30 UTC (08:30 AM Singapore Time)
-    - cron: '30 0 * * *'
+    # Runs twice a week (Mon & Thu) at 00:30 UTC (08:30 AM Singapore Time)
+    - cron: '30 0 * * 1,4'
   workflow_dispatch: # Allows 1-click manual trigger anytime
 
 permissions:
@@ -36,3 +36,14 @@ jobs:
           git add data/ dist/
           git diff --staged --quiet || git commit -m "chore(stock-healer): auto-heal out-of-stock ASINs with active Amazon.sg fallbacks [skip ci]"
           git push origin main || true
+
+      - name: 🌐 Deploy Updated dist/ to GitHub Pages (gh-pages)
+        run: |
+          cd dist
+          git init
+          git config user.name "Antigravity Autonomous Stock Healer"
+          git config user.email "bot@auraequip.com"
+          git checkout -b gh-pages
+          git add -A
+          git commit -m "chore(pages): sync live gh-pages from stock healer"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages

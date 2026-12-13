@@ -2,7 +2,7 @@ import { ProfitOptimizer } from '../src/profit-optimizer.js';
 
 async function run() {
   console.log('================================================================================');
-  console.log('📊 GLOWDEVICE SG: SALES & MARKETING PROFIT OPTIMIZATION ENGINE');
+  console.log('📊 PUREAIR SG: SALES & MARKETING PROFIT OPTIMIZATION ENGINE');
   console.log('================================================================================\n');
 
   const optimizer = new ProfitOptimizer();

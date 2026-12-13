@@ -47,6 +47,16 @@ export class SiteBuilder {
     // 3. Output High-End Modern Stylesheet
     this.writeStylesheet();
 
+    // 3.5. Clean stale product, category, and guide pages before generating current ones
+    const validProductFiles = new Set(productsWithReviews.map(p => `${p.slug}.html`));
+    if (fs.existsSync(this.productsDir)) {
+      fs.readdirSync(this.productsDir).forEach(f => {
+        if (f.endsWith('.html') && !validProductFiles.has(f)) {
+          fs.unlinkSync(path.join(this.productsDir, f));
+        }
+      });
+    }
+
     // 4. Generate Individual Product Review Pages
     for (const item of productsWithReviews) {
       const html = this.renderProductPage(item, productsWithReviews);
@@ -55,6 +65,14 @@ export class SiteBuilder {
 
     // 5. Generate Category Pages
     const categories = [...new Set(productsWithReviews.map(p => p.categorySlug))];
+    const validCategoryFiles = new Set(categories.map(c => `${c}.html`));
+    if (fs.existsSync(this.categoryDir)) {
+      fs.readdirSync(this.categoryDir).forEach(f => {
+        if (f.endsWith('.html') && !validCategoryFiles.has(f)) {
+          fs.unlinkSync(path.join(this.categoryDir, f));
+        }
+      });
+    }
     for (const catSlug of categories) {
       const catProducts = productsWithReviews.filter(p => p.categorySlug === catSlug);
       const html = this.renderCategoryPage(catSlug, catProducts, productsWithReviews);
@@ -63,6 +81,14 @@ export class SiteBuilder {
 
     // 5.5. Generate Singapore SEO Buyer Guides
     const guides = this.getSeoGuidesData(productsWithReviews);
+    const validGuideFiles = new Set(guides.map(g => `${g.slug}.html`));
+    if (fs.existsSync(this.guidesDir)) {
+      fs.readdirSync(this.guidesDir).forEach(f => {
+        if (f.endsWith('.html') && !validGuideFiles.has(f)) {
+          fs.unlinkSync(path.join(this.guidesDir, f));
+        }
+      });
+    }
     for (const guide of guides) {
       const html = this.renderGuidePage(guide, productsWithReviews);
       fs.writeFileSync(path.join(this.guidesDir, `${guide.slug}.html`), html, 'utf-8');
@@ -79,7 +105,7 @@ export class SiteBuilder {
     return {
       pagesCount: productsWithReviews.length + categories.length + guides.length + 1,
       distPath: this.distDir,
-      zipPath: path.join(CONFIG.paths.root, 'glowdevice-dist.zip')
+      zipPath: path.join(CONFIG.paths.root, 'pureair-dist.zip')
     };
   }
 
@@ -88,9 +114,9 @@ export class SiteBuilder {
       const scriptPath = path.join(CONFIG.paths.root, 'scripts', 'package-zip.ps1');
       if (fs.existsSync(scriptPath)) {
         execSync(`powershell -ExecutionPolicy Bypass -File "${scriptPath}"`, { stdio: 'ignore' });
-        console.log(`\x1b[32m✔ Automated deploy package synced: glowdevice-dist.zip (POSIX forward slashes enforced)\x1b[0m`);
+        console.log(`\x1b[32m✔ Automated deploy package synced: pureair-dist.zip (POSIX forward slashes enforced)\x1b[0m`);
 
-        if (process.env.NETLIFY_AUTH_TOKEN) {
+        if (process.env.NETLIFY_AUTH_TOKEN && process.env.DEPLOY_ON_BUILD === 'true') {
           try {
             const { deployToNetlify } = await import('../scripts/deploy-to-netlify.js');
             await deployToNetlify();
@@ -845,7 +871,7 @@ footer.ergo-footer {
         <a href="#guides" class="nav-link">Singapore Guides</a>
         <a href="./category/compressor-dehumidifiers.html" class="nav-link">Compressor Dehumidifiers</a>
         <a href="./category/hepa-air-purifiers.html" class="nav-link">HEPA Air Purifiers</a>
-        <a href="./category/wardrobe-mold-defense.html" class="nav-link">Wardrobe Mold Defense</a>
+        <a href="./category/compact-wardrobe-dehumidifiers.html" class="nav-link">Wardrobe Mold Defense</a>
         <a href="./category/air-monitors.html" class="nav-link">Air Monitors & Sensors</a>
       </nav>
     </div>
@@ -872,7 +898,7 @@ footer.ergo-footer {
           <button class="segment-btn active" onclick="filterCategory('all', this)">All Hardware (${products.length})</button>
           <button class="segment-btn" onclick="filterCategory('compressor-dehumidifiers', this)">Compressor Dehumidifiers</button>
           <button class="segment-btn" onclick="filterCategory('hepa-air-purifiers', this)">HEPA Air Purifiers</button>
-          <button class="segment-btn" onclick="filterCategory('wardrobe-mold-defense', this)">Wardrobe Mold Defense</button>
+          <button class="segment-btn" onclick="filterCategory('compact-wardrobe-dehumidifiers', this)">Wardrobe Mold Defense</button>
           <button class="segment-btn" onclick="filterCategory('air-monitors', this)">Air Monitors & Sensors</button>
         </div>
       </div>
@@ -915,7 +941,7 @@ footer.ergo-footer {
       </div>
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
         <div>Copyright &copy; ${new Date().getFullYear()} PureAir SG. All rights reserved.</div>
-        <div>Singapore 230V / HDB Ergonomic Tested</div>
+        <div>Singapore 230V / HDB Humidity Tested</div>
       </div>
     </div>
   </footer>
@@ -946,7 +972,7 @@ footer.ergo-footer {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${product.title} — Singapore Price & Ergonomic Review (2026)</title>
+  <title>${product.title} — Singapore Price & Climate Review (2026)</title>
   <meta name="description" content="${product.rawDescription}">
   <link rel="stylesheet" href="../assets/styles.css?v=20261104_v4">
 </head>
@@ -954,7 +980,7 @@ footer.ergo-footer {
   <header class="ergo-header">
     <div class="container ergo-nav">
       <a href="../index.html" class="brand-mark">
-        <div class="brand-logo-icon">G</div>
+        <div class="brand-logo-icon">💧</div>
         <span>PureAir SG</span>
       </a>
       <nav class="nav-menu">
@@ -994,6 +1020,17 @@ footer.ergo-footer {
         <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 14px; color: var(--ergo-text-primary);">
           Singapore Technical & Climate Specifications
         </h3>
+        ${typeof product.singaporeSpecs === 'string' ? `
+        <table class="spec-table">
+          <tbody>
+            <tr><td>Singapore Compatibility</td><td>${product.singaporeSpecs}</td></tr>
+            <tr><td>ASIN</td><td>${product.asin}</td></tr>
+            <tr><td>Brand</td><td>${product.brand}</td></tr>
+            <tr><td>Category</td><td>${product.category}</td></tr>
+            <tr><td>Fulfillment</td><td>Amazon.sg Prime</td></tr>
+          </tbody>
+        </table>
+        ` : `
         <table class="spec-table">
           <tbody>
             ${Object.entries(product.singaporeSpecs || {}).map(([key, val]) => `
@@ -1004,6 +1041,7 @@ footer.ergo-footer {
             `).join('')}
           </tbody>
         </table>
+        `}
       </div>
 
       <aside>
@@ -1059,20 +1097,20 @@ footer.ergo-footer {
   }
 
   renderCategoryPage(categorySlug, catProducts, allProducts) {
-    const catName = catProducts[0]?.category || 'Ergonomic Workspace Hardware';
+    const catName = catProducts[0]?.category || 'Smart Climate Hardware';
     return `<!DOCTYPE html>
 <html lang="en-SG">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${catName} Singapore — Best Ergonomics & Prices (2026)</title>
+  <title>${catName} Singapore — Best Climate Tech & Prices (2026)</title>
   <link rel="stylesheet" href="../assets/styles.css?v=20261104_v4">
 </head>
 <body>
   <header class="ergo-header">
     <div class="container ergo-nav">
       <a href="../index.html" class="brand-mark">
-        <div class="brand-logo-icon">G</div>
+        <div class="brand-logo-icon">💧</div>
         <span>PureAir SG</span>
       </a>
       <nav class="nav-menu">
@@ -1105,7 +1143,7 @@ footer.ergo-footer {
         slug: 'compressor-vs-desiccant-dehumidifier-singapore-guide',
         seoTitle: 'Compressor vs Desiccant Dehumidifiers: Which is Best for Singapore HDB Flats? (2026)',
         summary: 'Singapore sits at 80% to 90% ambient relative humidity year-round. Discover why rotary compressor units outperform peltier and desiccant models for tropical mold eradication, energy consumption, and laundry drying.',
-        heroProduct: products.find(p => p.asin === 'B0GSX4BP21') || products[0],
+        heroProduct: products.find(p => p.asin === 'B0HCTFM5TG') || products.find(p => p.categorySlug === 'compressor-dehumidifiers' && p.inStock !== false) || products[0],
         content: `
           <p>Singapore's ambient relative humidity fluctuates between 75% and 95% across the year. In sealed HDB bedrooms and modern condominiums with concrete walls, this excessive moisture triggers rapid black mold (Aspergillus and Cladosporium) growth on walls, leather bags, and bedframes within weeks.</p>
           <p>While inexpensive semiconductor Peltier units struggle to collect even 300ml of water a day, rotary compressor dehumidifiers extract between 10 and 16 liters every 24 hours. They run on eco-friendly R290 refrigerant, consuming less than 220 watts while rapidly dropping indoor humidity from 85% down to a healthy 50% mold-inhibition threshold.</p>
@@ -1121,7 +1159,7 @@ footer.ergo-footer {
         slug: 'singapore-haze-pm25-hepa-air-purifier-buying-guide',
         seoTitle: 'Singapore Haze & PM2.5 Defense: Medical-Grade H13 True HEPA Purifier Buying Guide (2026)',
         summary: 'How to safeguard your family from seasonal transboundary haze, road pollution, and volatile indoor VOCs. What CADR ratings and true HEPA filtration you actually need for Singapore master bedrooms.',
-        heroProduct: products.find(p => p.asin === 'B08L73QL1V') || products[1],
+        heroProduct: products.find(p => p.asin === 'B0GJ75792F') || products.find(p => p.categorySlug === 'hepa-air-purifiers' && p.inStock !== false) || products[1],
         content: `
           <p>During the regional dry season, transboundary smoke haze can push Singapore's 24-hour PSI and PM2.5 concentrations into the unhealthy bracket without warning. Microscopic PM2.5 particles bypass the nasal lining and enter the bloodstream, aggravating asthma, sinus inflammation, and infant allergies.</p>
           <p>True medical-grade H13 HEPA filters capture 99.97% of airborne particulate matter down to 0.3 microns, including fine combustion smoke, dust mite allergens, and pollen spores. When paired with high Clean Air Delivery Rate (CADR) fans, they circulate and purify the entire volume of a typical 4-room HDB living area in under 15 minutes.</p>
@@ -1139,7 +1177,7 @@ footer.ergo-footer {
         summary: 'Why disposable silica gel packs and Thirsty Hippo tubs fail in Singapore humidity within 3 weeks. Comparing renewable mini dehumidifiers, dry-box hygrometers, and airtight sealing for luxury leather care.',
         heroProduct: products.find(p => p.asin === 'B0FVFCB9F6') || products[2],
         content: `
-          <p>Every homeowner in Singapore has experienced the heartbreak of opening a built-in wardrobe to discover white powdery mildew fuzz coating leather Chanel, Herm�s, or Louis Vuitton bags and designer dress shoes.</p>
+          <p>Every homeowner in Singapore has experienced the heartbreak of opening a built-in wardrobe to discover white powdery mildew fuzz coating leather Chanel, Hermès, or Louis Vuitton bags and designer dress shoes.</p>
           <p>Disposable calcium chloride moisture absorbers quickly fill with caustic alkaline water, posing leakage risks that permanently stain exotic leathers. Compact rechargeable Peltier and renewable silica cartridges offer a non-toxic, spill-proof alternative that keeps wardrobe microclimates dry for years.</p>
           <h3>Best Practices for Tropical Luxury Wardrobe Defense</h3>
           <ul>
@@ -1166,7 +1204,7 @@ footer.ergo-footer {
   <header class="ergo-header">
     <div class="container ergo-nav">
       <a href="../index.html" class="brand-mark">
-        <div class="brand-logo-icon">G</div>
+        <div class="brand-logo-icon">💧</div>
         <span>PureAir SG</span>
       </a>
       <nav class="nav-menu">

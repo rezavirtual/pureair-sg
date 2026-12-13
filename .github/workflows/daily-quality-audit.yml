@@ -2,8 +2,8 @@ name: Quality Manager Daily Verification & Self-Healing
 
 on:
   schedule:
-    # Runs automatically every day at 00:00 UTC (08:00 AM Singapore Time)
-    - cron: '0 0 * * *'
+    # Runs twice a week (Mon & Thu) at 00:00 UTC (08:00 AM Singapore Time)
+    - cron: '0 0 * * 1,4'
   workflow_dispatch: # Allows 1-tap manual inspection from GitHub mobile or browser
 
 jobs:

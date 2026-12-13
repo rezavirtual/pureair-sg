@@ -39,7 +39,7 @@ const server = http.createServer((req, res) => {
 
 server.listen(PORT, () => {
   console.log(`================================================================`);
-  console.log(`🪑 GlowDevice SG Sales & Marketing Dashboard Server`);
+  console.log(`🪑 PureAir SG Sales & Marketing Dashboard Server`);
   console.log(`👉 Live at: http://localhost:${PORT}`);
   console.log(`================================================================`);
 });

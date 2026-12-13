@@ -4,7 +4,7 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 $ErrorActionPreference = 'Stop'
 $rootDir = (Get-Item -Path $PSScriptRoot).Parent.FullName
 $sourceDir = Join-Path $rootDir 'dist'
-$zipPath = Join-Path $rootDir 'glowdevice-dist.zip'
+$zipPath = Join-Path $rootDir 'pureair-dist.zip'
 
 if (Test-Path $zipPath) {
     Remove-Item -Path $zipPath -Force
@@ -20,7 +20,7 @@ foreach ($file in $files) {
 
 $zip.Dispose()
 
-Write-Host "Successfully created glowdevice-dist.zip with POSIX forward slashes"
+Write-Host "Successfully created pureair-dist.zip with POSIX forward slashes"
 $inspect = [System.IO.Compression.ZipFile]::OpenRead($zipPath)
 Write-Host "Total entries:" $inspect.Entries.Count
 $inspect.Entries | Select-Object -First 15 -Property FullName | Format-Table -AutoSize
