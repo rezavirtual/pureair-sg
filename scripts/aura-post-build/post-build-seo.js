@@ -815,10 +815,10 @@ const SEASONAL_CONFIG = {
 };
 
 const FLAGSHIP_ADS_PAGES = [
-  { storeId: 'glow', slug: 'braun-smart-ipl-silk-expert-pro-5-ipl5157', asin: 'B09WG9R7MY', shortName: 'Braun Silk·Expert Pro 5 IPL', fallbackPrice: 'S$581.37', accent: '#7c3aed' },
-  { storeId: 'glow', slug: 'bestqool-photon-7-color-led-light-therapy-mask', asin: 'B09QQ8MWGT', shortName: 'Bestqool 7-Color LED Mask', fallbackPrice: 'S$386.89', accent: '#7c3aed' },
-  { storeId: 'brew', slug: 'delonghi-nespresso-lattissima-one-capsule-machine', asin: 'B07TX8MT4F', shortName: "De'Longhi Lattissima One", fallbackPrice: 'S$480.00', accent: '#b45309' },
-  { storeId: 'brew', slug: 'nespresso-vertuo-next-deluxe-creamy-white', asin: 'B0GKC1DJCK', shortName: 'Nespresso Vertuo Next Deluxe', fallbackPrice: 'S$336.95', accent: '#b45309' }
+  { storeId: 'glow', slug: 'braun-smart-ipl-silk-expert-pro-5-ipl5157', asin: 'B09WG9R7MY', shortName: 'Braun Silk·Expert Pro 5 IPL', fallbackPrice: 'S$649.73', accent: '#7c3aed' },
+  { storeId: 'glow', slug: 'bestqool-photon-7-color-led-light-therapy-mask', asin: 'B09QQ8MWGT', shortName: 'Bestqool 7-Color LED Mask', fallbackPrice: 'S$387.34', accent: '#7c3aed' },
+  { storeId: 'brew', slug: 'delonghi-nespresso-lattissima-one-capsule-machine', asin: 'B07TX8MT4F', shortName: "De'Longhi Lattissima One", fallbackPrice: 'S$360.14', accent: '#b45309' },
+  { storeId: 'brew', slug: 'nespresso-vertuo-next-deluxe-creamy-white', asin: 'B0GKC1DJCK', shortName: 'Nespresso Vertuo Next Deluxe', fallbackPrice: 'S$239.89', accent: '#b45309' }
 ];
 
 function loadAdsConfig(store) {
