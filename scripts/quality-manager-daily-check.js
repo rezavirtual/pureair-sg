@@ -159,6 +159,6 @@ export async function runQualityAudit(storeDir) {
 
 // Direct execution
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const storePath = process.argv[2] ? path.resolve(process.argv[2]) : path.join(__dirname, 'PureAir-SG');
+  const storePath = process.argv[2] ? path.resolve(process.argv[2]) : path.join(__dirname, '..');
   runQualityAudit(storePath).catch(console.error);
 }
