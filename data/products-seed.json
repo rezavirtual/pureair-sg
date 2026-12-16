@@ -1,44 +1,5 @@
 [
   {
-    "asin": "B08L73QL1V",
-    "slug": "levoit-core-300s-smart-hepa-air-purifier",
-    "title": "LEVOIT Core 300S Smart H13 True HEPA Air Purifier with Real-Time Air Quality Sensor",
-    "brand": "LEVOIT",
-    "category": "HEPA Air Purifiers",
-    "categorySlug": "hepa-air-purifiers",
-    "priceSgd": 227.86,
-    "originalPriceSgd": 269,
-    "commissionRate": 0.1,
-    "rating": 4.7,
-    "reviewsCount": 17240,
-    "ecvRank": 1,
-    "isHighTicket": true,
-    "isBudgetPick": false,
-    "imageFile": "b08l73ql1v.jpg",
-    "officialImageUrl": "https://m.media-amazon.com/images/I/71Z5hcs+9qL._AC_SL1500_.jpg",
-    "features": [
-      "Smart H13 True HEPA 3-stage filtration capturing 99.97% of haze, dust, pollen, and pet dander",
-      "VortexAir 3.0 technology refreshes 1,095 sq ft in 60 minutes with 360-degree intake",
-      "QuietKEAP 22dB Sleep Mode with auto display-off engineered for quiet bedroom rest",
-      "Smart VeSync App & Voice Assistant support for Alexa and Google Assistant automation"
-    ],
-    "singaporeSpecs": "VortexAir 360° airflow, cleans standard HDB 4-room living room in 15 mins, 230V Singapore safety rated, VeSync app compatible with Singtel/StarHub fiber.",
-    "pros": [
-      "Top-rated Amazon air purifier globally with over 17,000 verified 5-star reviews",
-      "Smart laser sensor adjusts fan speeds automatically when cooking or haze increases",
-      "Ultra-efficient 23W motor costs under S$0.05/day for 24/7 continuous operation"
-    ],
-    "cons": [
-      "Replacement filters recommended every 6 to 8 months for optimal allergen trapping"
-    ],
-    "rawDescription": "LEVOIT Core 300S Smart Air Purifier features H13 True HEPA filtration, smart app control, and whisper-quiet sleep mode for Singapore bedrooms and living rooms.",
-    "affiliateUrl": "https://www.amazon.sg/s?k=LEVOIT%20HEPA%20Air%20Purifiers&tag=pettechsg-22&linkCode=ogi",
-    "commissionPerSaleSgd": 22.79,
-    "effectiveCv": 0.035,
-    "expectedYieldPer100Clicks": 79.77,
-    "inStock": false
-  },
-  {
     "asin": "B0GL7NYHP3",
     "slug": "aromaroom-smart-hepa-air-purifier-pm25-monitor",
     "title": "AromaRoom Smart Air Purifier for Large Living Spaces with Real-Time PM2.5 Monitor",
@@ -78,45 +39,6 @@
     "inStock": true
   },
   {
-    "asin": "B001GKLYDK",
-    "slug": "blueair-classic-smokestop-hepasilent-air-purifier",
-    "title": "Blueair Classic Particle & SmokeStop Active Carbon Air Purifier",
-    "brand": "Blueair",
-    "category": "HEPA Air Purifiers",
-    "categorySlug": "hepa-air-purifiers",
-    "priceSgd": 125.54,
-    "originalPriceSgd": 169,
-    "commissionRate": 0.1,
-    "rating": 4.7,
-    "reviewsCount": 880,
-    "ecvRank": 3,
-    "isHighTicket": false,
-    "isBudgetPick": false,
-    "imageFile": "b001gklydk.jpg",
-    "officialImageUrl": "https://m.media-amazon.com/images/I/81NBlwPgkXL._AC_SL1500_.jpg",
-    "features": [
-      "Blueair HEPASilent dual-stage mechanical and electrostatic filtration technology",
-      "Heavy-duty SmokeStop activated coconut carbon layer absorbs toxic gases, VOCs, and kitchen odors",
-      "Galvanized Swedish steel chassis engineered for 10+ years of continuous service",
-      "Zero ozone emission certified by the California Air Resources Board (CARB)"
-    ],
-    "singaporeSpecs": "High-density coconut carbon matrix, specialized for haze season PM2.5 and cooking odor extraction, 230V Singapore standard compatible.",
-    "pros": [
-      "Unrivaled odor and smoke destruction compared to standard mesh carbon sheets",
-      "Durable all-metal build eliminates plastic rattle and vibration",
-      "HEPASilent technology delivers high airflow with lower power consumption"
-    ],
-    "cons": [
-      "Slightly heavier unit due to solid steel internal components"
-    ],
-    "rawDescription": "Blueair SmokeStop Air Purifier utilizes patented HEPASilent filtration and activated coconut carbon to neutralize Singapore haze and indoor cooking smells.",
-    "affiliateUrl": "https://www.amazon.sg/s?k=Blueair%20HEPA%20Air%20Purifiers&tag=pettechsg-22&linkCode=ogi",
-    "commissionPerSaleSgd": 12.55,
-    "effectiveCv": 0.055,
-    "expectedYieldPer100Clicks": 69.03,
-    "inStock": false
-  },
-  {
     "asin": "B0DYDZRD1F",
     "slug": "cobectal-compact-3in1-hepa-bedroom-air-purifier",
     "title": "Cobectal Compact 3-in-1 True HEPA Bedroom Air Purifier",
@@ -149,89 +71,11 @@
       "Best suited for individual rooms up to 200 sq ft rather than large living halls"
     ],
     "rawDescription": "Cobectal Compact 3-in-1 HEPA Air Purifier offers affordable, whisper-quiet clean air for Singapore bedrooms, nurseries, and home office desks.",
-    "affiliateUrl": "https://www.amazon.sg/s?k=Cobectal%20HEPA%20Air%20Purifiers&tag=pettechsg-22&linkCode=ogi",
+    "affiliateUrl": "https://www.amazon.sg/dp/B0DYDZRD1F/?tag=pettechsg-22&linkCode=ogi&th=1&psc=1",
     "commissionPerSaleSgd": 6.98,
     "effectiveCv": 0.085,
     "expectedYieldPer100Clicks": 59.33,
-    "inStock": false
-  },
-  {
-    "asin": "B0GJ75792F",
-    "slug": "smart-auto-pm25-medical-grade-hepa-air-purifier",
-    "title": "Smart Auto PM2.5 Medical-Grade HEPA Air Purifier for Allergies & Pets",
-    "brand": "AirDoctor Pro",
-    "category": "HEPA Air Purifiers",
-    "categorySlug": "hepa-air-purifiers",
-    "priceSgd": 135.94,
-    "originalPriceSgd": 179,
-    "commissionRate": 0.1,
-    "rating": 4.8,
-    "reviewsCount": 540,
-    "ecvRank": 5,
-    "isHighTicket": false,
-    "isBudgetPick": false,
-    "imageFile": "b0gj75792f.jpg",
-    "officialImageUrl": "https://m.media-amazon.com/images/I/71JJaQxyx-L._AC_SL1500_.jpg",
-    "features": [
-      "Medical-grade UltraHEPA filter traps particles down to 0.003 microns (100x smaller than standard HEPA)",
-      "Automated PM2.5 laser air quality sensor adjusts airflow dynamically",
-      "Sealed airflow system prevents dirty air bypass around filter seals",
-      "Dedicated Pet & Allergen mode specifically tuned to capture floating fur and dust mites"
-    ],
-    "singaporeSpecs": "UltraHEPA 0.003 micron capture, automatic laser particle scanner, 230V Singapore electrical safety compliant, CADR 260 m³/h.",
-    "pros": [
-      "Captures ultra-fine particles 100x smaller than conventional HEPA filters",
-      "Instant relief for Singapore sinus, dust mite allergy, and asthma sufferers",
-      "Clear color LED ring shows real-time air status from across the room"
-    ],
-    "cons": [
-      "Filter housing requires unlatching back panel to replace"
-    ],
-    "rawDescription": "Medical-Grade UltraHEPA Air Purifier with smart auto PM2.5 laser sensor delivers clinic-standard allergen and haze protection for Singapore households.",
-    "affiliateUrl": "https://www.amazon.sg/s?k=AirDoctor%20Pro%20HEPA%20Air%20Purifiers&tag=pettechsg-22&linkCode=ogi",
-    "commissionPerSaleSgd": 13.59,
-    "effectiveCv": 0.055,
-    "expectedYieldPer100Clicks": 74.75,
-    "inStock": false
-  },
-  {
-    "asin": "B0GSX4BP21",
-    "slug": "devola-smart-compressor-dehumidifier-12l-carbon",
-    "title": "Devola Smart Compressor Dehumidifier 12L/Day with Activated Carbon Filter",
-    "brand": "Devola",
-    "category": "Compressor Dehumidifiers",
-    "categorySlug": "compressor-dehumidifiers",
-    "priceSgd": 235.7,
-    "originalPriceSgd": 299,
-    "commissionRate": 0.1,
-    "rating": 4.7,
-    "reviewsCount": 380,
-    "ecvRank": 6,
-    "isHighTicket": true,
-    "isBudgetPick": false,
-    "imageFile": "b0gsx4bp21.jpg",
-    "officialImageUrl": "https://m.media-amazon.com/images/I/614sLHS7oWL._AC_SL1254_.jpg",
-    "features": [
-      "High-performance tropical compressor extracts up to 12 Liters of moisture per day",
-      "Dual dehumidification & air purification with activated carbon odor filter",
-      "Dedicated Laundry Drying Mode rapidly dries clothes indoors during rainy monsoon months",
-      "Continuous drainage outlet port with included hose for 24/7 unmonitored operation"
-    ],
-    "singaporeSpecs": "12L/day extraction rate at 30°C/80% RH, continuous drainage hose included, eco-friendly R290 refrigerant, 360° castor wheels for easy room transfer.",
-    "pros": [
-      "Stops wall mold, mildew, and leather bag damage during humid Singapore monsoon spells",
-      "Dries a full load of laundry indoors in 3 to 4 hours without damp smell",
-      "Digital target humidity regulator allows setting 40% to 80% relative humidity"
-    ],
-    "cons": [
-      "10.5kg weight makes castor wheels necessary for room-to-room moving"
-    ],
-    "rawDescription": "Devola 12L Smart Compressor Dehumidifier eliminates tropical moisture, prevents closet mold, and dries damp laundry indoors across Singapore HDBs and condos.",
-    "affiliateUrl": "https://www.amazon.sg/s?k=Devola%20Compressor%20Dehumidifiers&tag=pettechsg-22&linkCode=ogi",
-    "commissionPerSaleSgd": 23.57,
-    "effectiveCv": 0.035,
-    "expectedYieldPer100Clicks": 82.5,
-    "inStock": false
+    "inStock": true
   },
   {
     "asin": "B0HCTFM5TG",
@@ -466,45 +310,6 @@
     "effectiveCv": 0.085,
     "expectedYieldPer100Clicks": 14.37,
     "inStock": true
-  },
-  {
-    "asin": "B0H794KJX7",
-    "slug": "portable-laser-air-quality-monitor-pm25-pm10",
-    "title": "Portable Laser Air Quality Monitor PM2.5, PM10 & Temperature Sensor",
-    "brand": "AirScan Pro",
-    "category": "Air Monitors & Sensors",
-    "categorySlug": "air-monitors",
-    "priceSgd": 61.31,
-    "originalPriceSgd": 79,
-    "commissionRate": 0.1,
-    "rating": 4.6,
-    "reviewsCount": 310,
-    "ecvRank": 13,
-    "isHighTicket": false,
-    "isBudgetPick": true,
-    "imageFile": "b0h794kjx7.jpg",
-    "officialImageUrl": "https://m.media-amazon.com/images/I/61qxRfdS16L._AC_SL1254_.jpg",
-    "features": [
-      "High-precision optical laser scattering particle sensor for instant PM2.5 & PM10 detection",
-      "Bright full-color LCD display with instant green/yellow/red air quality grading",
-      "Built-in rechargeable lithium battery allows carrying from room to room or in cars",
-      "Real-time ambient temperature and relative humidity tracking"
-    ],
-    "singaporeSpecs": "Laser particle sensor (0.3 - 10 micron), USB-C rechargeable, 1,200mAh battery, calibrated for Singapore NEA PSI and PM2.5 air standards.",
-    "pros": [
-      "Provides definitive proof whether your air purifier is actually working effectively",
-      "Compact handheld design lets you test air quality in bedrooms, kitchens, and vehicles",
-      "Fast 1-second refresh rate displays instant spikes from cooking smoke or open windows"
-    ],
-    "cons": [
-      "Best kept on continuous USB-C charging for 24/7 tabletop monitoring"
-    ],
-    "rawDescription": "AirScan Pro Portable Laser Air Quality Monitor measures PM2.5 haze, humidity, and temperature in real-time across Singapore living spaces.",
-    "affiliateUrl": "https://www.amazon.sg/s?k=AirScan%20Pro%20Air%20Monitors%20%26%20Sensors&tag=pettechsg-22&linkCode=ogi",
-    "commissionPerSaleSgd": 6.13,
-    "effectiveCv": 0.085,
-    "expectedYieldPer100Clicks": 52.1,
-    "inStock": false
   },
   {
     "asin": "B08DNJ8L55",
