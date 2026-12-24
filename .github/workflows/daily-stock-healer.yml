@@ -33,11 +33,12 @@ jobs:
         run: |
           git config user.name "Antigravity Autonomous Stock Healer"
           git config user.email "bot@auraequip.com"
-          git add data/ dist/
+          git add data/
           git diff --staged --quiet || git commit -m "chore(stock-healer): auto-heal out-of-stock ASINs with active Amazon.sg fallbacks [skip ci]"
           git push origin main || true
 
       - name: 🌐 Deploy Updated dist/ to GitHub Pages (gh-pages)
+        if: false # Disabled: Production gh-pages deployments are managed by deploy-all-7.js
         run: |
           cd dist
           git init
